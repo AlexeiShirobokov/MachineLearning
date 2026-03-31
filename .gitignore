@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local model artifacts
+models/*.pt
+models/*.pth
+models/*.pkl
+models/*.joblib
+models/*.cbm
+models/*.json
+
+# Data
+data/raw/*.xlsx
+data/raw/OC/*.xlsx
+data/raw/*.csv
+data/raw/*.parquet
+
+# Processed data
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.pkl
+
+# Optional: keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
